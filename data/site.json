@@ -1,0 +1,71 @@
+{
+  "mark": "高",
+  "kicker": "BOOK NOTES · 01",
+  "title": "高考英语阅读理解底层逻辑",
+  "subtitle": "READING LOGIC",
+  "description": "把真题拆成结构、题型与证据链：先看作者怎么组织，再看题目要你做什么。",
+  "stats": [
+    "22 篇真题",
+    "8 类逻辑词",
+    "6 类题型"
+  ],
+  "hero": {
+    "eyebrow": "拆书实验室 · 第 01 本",
+    "title": "阅读理解，其实是在找证据",
+    "lead": "不是逐字翻译，而是判断结构、识别题型、排除干扰。这里把 2023–2025 年高考英语 C/D 篇拆成可检索的笔记：原文、题目、答案、逐题解析与全文翻译。",
+    "meta": [
+      "<strong>22</strong> 篇真题",
+      "<strong>86</strong> 道标准答案",
+      "<strong>8</strong> 类逻辑词",
+      "<strong>5</strong> 种文章结构"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "01 · METHOD",
+      "title": "题型总览",
+      "desc": "细节、推断、主旨、词义、结构、态度：每类题只练一个核心动作。",
+      "href": "content/01-method/02-question-types.md"
+    },
+    {
+      "kicker": "02 · STRUCTURE",
+      "title": "文章结构",
+      "desc": "转折式、问题—解决、研究—结论、介绍—评价、现象—解释。",
+      "href": "content/01-method/03-structure.md"
+    },
+    {
+      "kicker": "03 · TRAPS",
+      "title": "选项陷阱",
+      "desc": "偷换对象、无中生有、范围错、答非所问、因果倒置、语气陷阱。",
+      "href": "content/01-method/04-traps.md"
+    },
+    {
+      "kicker": "04 · PAPERS",
+      "title": "真题速查",
+      "desc": "按年份、卷别筛选 22 篇真题 + 1 篇开篇样题，直接进入原文与逐题解析。",
+      "href": "#/passages"
+    },
+    {
+      "kicker": "05 · WORDS",
+      "title": "逻辑词八类",
+      "desc": "并列、转折、因果、举例、对比、时间、条件、总结。",
+      "href": "content/03-appendix/01-logic-words.md"
+    },
+    {
+      "kicker": "06 · REVIEW",
+      "title": "复盘模板",
+      "desc": "三遍复盘法、错题表、六种错因，把“做对”变成“会做”。",
+      "href": "content/03-appendix/03-review.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[读结构] --> B[判题型]\n  B --> C[回原文]\n  C --> D[排干扰]\n  D --> E[写复盘]\n  E -.-> A",
+  "explorer": {
+    "kind": "passages",
+    "data": "data/passages.json",
+    "title": "真题速查",
+    "desc": "22 篇高考 C/D 篇 + 1 篇开篇样题。按年份、卷别筛选，点开即可看原文、题目、答案与逐题解析。"
+  },
+  "sidebarFoot": "基于 2023–2025 年 C/D 篇整理<br>仅用于学习与复盘",
+  "footer": "拆书实验室 · 《高考英语阅读理解底层逻辑》笔记 ｜ 内容由原书 OCR 文本整理，版权归原作者所有 ｜ <a href=\"#/all\">全部笔记</a>",
+  "homeNote": "方法篇由 22 篇真题的解析归纳而成，不是原书独立章节的逐字搬运；开篇样题原文有截断。"
+}

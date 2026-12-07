@@ -1,0 +1,173 @@
+{
+  "groups": [
+    {
+      "title": "开始",
+      "items": [
+        {
+          "title": "导读",
+          "path": "README.md"
+        },
+        {
+          "title": "使用方法",
+          "path": "content/01-method/01-how-to-use.md"
+        },
+        {
+          "title": "真题速查",
+          "path": "#/passages",
+          "tag": "23"
+        },
+        {
+          "title": "全部笔记",
+          "path": "#/all"
+        }
+      ]
+    },
+    {
+      "title": "方法：先会看题",
+      "items": [
+        {
+          "title": "题型总览",
+          "path": "content/01-method/02-question-types.md"
+        },
+        {
+          "title": "文章结构",
+          "path": "content/01-method/03-structure.md"
+        },
+        {
+          "title": "选项陷阱",
+          "path": "content/01-method/04-traps.md"
+        }
+      ]
+    },
+    {
+      "title": "2025 真题",
+      "items": [
+        {
+          "title": "2025 北京卷 C篇",
+          "path": "content/02-papers/2025-bj-c.md"
+        },
+        {
+          "title": "2025 北京卷 D篇",
+          "path": "content/02-papers/2025-bj-d.md"
+        },
+        {
+          "title": "2025 新课标Ⅰ卷 C篇",
+          "path": "content/02-papers/2025-xkb1-c.md"
+        },
+        {
+          "title": "2025 新课标Ⅰ卷 D篇",
+          "path": "content/02-papers/2025-xkb1-d.md"
+        },
+        {
+          "title": "2025 新课标Ⅱ卷 C篇",
+          "path": "content/02-papers/2025-xkb2-c.md"
+        },
+        {
+          "title": "2025 新课标Ⅱ卷 D篇",
+          "path": "content/02-papers/2025-xkb2-d.md"
+        }
+      ]
+    },
+    {
+      "title": "2024 真题",
+      "items": [
+        {
+          "title": "2024 全国甲卷 C篇",
+          "path": "content/02-papers/2024-jia-c.md"
+        },
+        {
+          "title": "2024 全国甲卷 D篇",
+          "path": "content/02-papers/2024-jia-d.md"
+        },
+        {
+          "title": "2024 北京卷 C篇",
+          "path": "content/02-papers/2024-bj-c.md"
+        },
+        {
+          "title": "2024 北京卷 D篇",
+          "path": "content/02-papers/2024-bj-d.md"
+        },
+        {
+          "title": "2024 新课标全国Ⅰ卷 C篇",
+          "path": "content/02-papers/2024-xkb1-c.md"
+        },
+        {
+          "title": "2024 新课标全国Ⅰ卷 D篇",
+          "path": "content/02-papers/2024-xkb1-d.md"
+        },
+        {
+          "title": "2024 新课标全国Ⅱ卷 C篇",
+          "path": "content/02-papers/2024-xkb2-c.md"
+        },
+        {
+          "title": "2024 新课标全国Ⅱ卷 D篇",
+          "path": "content/02-papers/2024-xkb2-d.md"
+        }
+      ]
+    },
+    {
+      "title": "2023 真题",
+      "items": [
+        {
+          "title": "2023 全国乙卷 C篇",
+          "path": "content/02-papers/2023-yi-c.md"
+        },
+        {
+          "title": "2023 全国乙卷 D篇",
+          "path": "content/02-papers/2023-yi-d.md"
+        },
+        {
+          "title": "2023 全国甲卷 C篇",
+          "path": "content/02-papers/2023-jia-c.md"
+        },
+        {
+          "title": "2023 全国甲卷 D篇",
+          "path": "content/02-papers/2023-jia-d.md"
+        },
+        {
+          "title": "2023 新高考Ⅰ卷 C篇",
+          "path": "content/02-papers/2023-xgk1-c.md"
+        },
+        {
+          "title": "2023 新高考Ⅰ卷 D篇",
+          "path": "content/02-papers/2023-xgk1-d.md"
+        },
+        {
+          "title": "2023 新高考Ⅱ卷 C篇",
+          "path": "content/02-papers/2023-xgk2-c.md"
+        },
+        {
+          "title": "2023 新高考Ⅱ卷 D篇",
+          "path": "content/02-papers/2023-xgk2-d.md"
+        }
+      ]
+    },
+    {
+      "title": "开篇样题",
+      "items": [
+        {
+          "title": "开篇样题 · Email Slavery",
+          "path": "content/02-papers/opening-email.md"
+        }
+      ]
+    },
+    {
+      "title": "语料与复盘",
+      "items": [
+        {
+          "title": "逻辑词八类",
+          "path": "content/03-appendix/01-logic-words.md",
+          "tag": "8"
+        },
+        {
+          "title": "题干动词",
+          "path": "content/03-appendix/02-question-verbs.md"
+        },
+        {
+          "title": "复盘模板",
+          "path": "content/03-appendix/03-review.md"
+        }
+      ]
+    }
+  ]
+}
